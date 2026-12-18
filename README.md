@@ -1,6 +1,6 @@
 # The wiki
 
-Welcome to the Commodore 64 Ultimate GitHub-based wiki!
+Welcome to NodeMixaholic's Commodore 64 Ultimate Wiki!
 
 Here, AI and I will teach you a little things about Commodore 64 Ultimate.
 
